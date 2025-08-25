@@ -1,0 +1,7 @@
+flask
+openai
+yaml
+os
+subprocess
+sigma
+pathlib
